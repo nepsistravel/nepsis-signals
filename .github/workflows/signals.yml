@@ -1,18 +1,20 @@
 name: Signals
 
 # Public-source signal feed shared by Nepsis Travel and the Contingent hub.
-# Fast pass every 15 minutes (urgent official sources); wide pass every 3 hours (everything).
+# Fast pass every 15 minutes (urgent official sources); news pass every hour (urgent sources plus every
+# news and lead source); wide pass every 3 hours (everything).
 # Runs every day. It writes data only: no Airtable, no email, no posts, and the job never
 # fails, so nothing reaches anyone's inbox. Output: the `data` branch (signals.json, health.json).
 on:
   schedule:
     - cron: '*/15 * * * *'
+    - cron: '37 * * * *'
     - cron: '7 */3 * * *'
   workflow_dispatch:
     inputs:
       mode:
         type: choice
-        options: [fast, wide]
+        options: [fast, news, wide]
         default: wide
 
 permissions:
@@ -55,7 +57,7 @@ jobs:
       - name: Scan
         if: env.HAS_TOKEN == 'true'
         env:
-          SCAN_MODE: ${{ github.event.inputs.mode || (github.event.schedule == '7 */3 * * *' && 'wide' || 'fast') }}
+          SCAN_MODE: ${{ github.event.inputs.mode || (github.event.schedule == '7 */3 * * *' && 'wide') || (github.event.schedule == '37 * * * *' && 'news') || 'fast' }}
           SIGNALS_OUT: data
           RELIEFWEB_APPNAME: ${{ secrets.RELIEFWEB_APPNAME }}
           URLHAUS_KEY: ${{ secrets.URLHAUS_KEY }}
