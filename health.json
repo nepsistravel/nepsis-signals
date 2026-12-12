@@ -1,0 +1,375 @@
+{
+  "sources": {
+    "ReliefWeb": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T17:50:42.642Z",
+      "found": 3,
+      "configured": true
+    },
+    "State Dept advisories": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T17:50:42.642Z",
+      "found": 2,
+      "configured": true
+    },
+    "US embassy alerts": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T20:15:52.783Z",
+      "found": 6,
+      "note": "no feed for: ky",
+      "configured": true
+    },
+    "UK FCDO travel advice": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T17:50:42.642Z",
+      "found": 0,
+      "configured": true
+    },
+    "CDC travel notices": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T17:50:42.642Z",
+      "found": 5,
+      "configured": true
+    },
+    "WHO outbreak news": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T17:50:42.642Z",
+      "found": 4,
+      "note": "4 WHO reports in 21 days: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo | Arboviral diseases (chikungunya, dengue, Zika) - Global | Influenza A(H5N1) - United States of America | Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic",
+      "configured": true,
+      "last_error": "The operation was aborted due to timeout"
+    },
+    "CDC cruise ship outbreaks": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T17:50:42.642Z",
+      "found": 1,
+      "note": "1 outbreak voyages ending in the last 30 days",
+      "configured": true,
+      "last_error": "The operation was aborted due to timeout"
+    },
+    "NWS alerts (U.S.)": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T20:15:52.783Z",
+      "found": 2,
+      "configured": true
+    },
+    "NHC hurricanes": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T20:15:52.783Z",
+      "found": 0,
+      "configured": true
+    },
+    "USGS earthquakes": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T20:15:52.783Z",
+      "found": 2,
+      "configured": true
+    },
+    "GDACS": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T20:15:52.783Z",
+      "found": 0,
+      "configured": true,
+      "last_error": "fetch failed"
+    },
+    "FAA airport status": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T20:15:52.783Z",
+      "found": 2,
+      "note": "2 airport program(s) read",
+      "configured": true
+    },
+    "National aviation news": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T20:15:52.783Z",
+      "found": 1,
+      "configured": true,
+      "last_error": "429 https://news.google.com/rss/search <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+    },
+    "News leads": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T20:15:52.783Z",
+      "found": 10,
+      "configured": true
+    },
+    "Cruise port leads": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T20:15:52.783Z",
+      "found": 2,
+      "configured": true
+    },
+    "Data breaches (HIBP)": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T17:50:42.642Z",
+      "found": 1,
+      "configured": true
+    },
+    "FTC consumer alerts": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T17:50:42.642Z",
+      "found": 0,
+      "configured": true
+    },
+    "FBI IC3 PSAs": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T17:50:42.642Z",
+      "found": 2,
+      "configured": true
+    },
+    "URLhaus": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T17:50:42.642Z",
+      "found": 1,
+      "configured": true
+    },
+    "OpenPhish": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T17:50:42.642Z",
+      "found": 2,
+      "configured": true
+    },
+    "DHS NTAS": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T20:15:52.783Z",
+      "found": 0,
+      "note": "0 NTAS items in 30 days (feed)",
+      "configured": true
+    },
+    "NWS severe alerts (all U.S.)": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T20:15:52.783Z",
+      "found": 107,
+      "note": "107 severe/extreme alerts nationwide",
+      "configured": true,
+      "last_error": "503 https://api.weather.gov/alerts/active <HTML><HEAD><TITLE>Error</TITLE></HEAD><BODY>\nAn error occurred while processing your request.<p>\nReference&#32;&#35;102&#46;974ddb17&#46;1794933535&#46;3904f0c"
+    },
+    "U.S. wildfires (NIFC)": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T20:15:52.783Z",
+      "found": 34,
+      "note": "34 active wildfires of 500+ acres",
+      "configured": true,
+      "last_error": "fetch failed"
+    },
+    "Violence leads": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T20:15:52.783Z",
+      "found": 79,
+      "configured": true
+    },
+    "GDELT unrest and terrorism": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_error": "fetch failed",
+      "last_ok": "2026-12-12T20:15:52.783Z",
+      "found": 49,
+      "note": "49 GDELT articles",
+      "configured": true
+    },
+    "Faith venue incidents": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T20:15:52.783Z",
+      "found": 92,
+      "note": "92 faith-venue leads",
+      "configured": true,
+      "last_error": "429 https://news.google.com/rss/search <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+    },
+    "CISA cyber alerts": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T20:15:52.783Z",
+      "found": 15,
+      "note": "15 CISA items in 3 days",
+      "configured": true
+    },
+    "Canada travel advisories": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T17:50:42.642Z",
+      "found": 0,
+      "note": "0 advisories updated in 3 days",
+      "configured": true,
+      "last_error": "fetch failed"
+    },
+    "NOAA tsunami": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T20:15:52.783Z",
+      "found": 0,
+      "note": "0 tsunami warnings, watches or advisories in 48 hours",
+      "configured": true
+    },
+    "NOAA space weather": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T17:50:42.642Z",
+      "found": 0,
+      "note": "0 severe space weather alerts in 2 days",
+      "configured": true
+    },
+    "ECDC threats report": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T17:50:42.642Z",
+      "found": 0,
+      "note": "0 weekly reports in 10 days",
+      "configured": true
+    },
+    "UK flood warnings": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T17:50:42.642Z",
+      "found": 0,
+      "note": "0 flood warnings in 2 days",
+      "configured": true,
+      "last_error": "429 https://environment.data.gov.uk/flood-monitoring/id/floods <html>\n<body>\n<p>You are making too many requests. Please try again later.</p>\n<p>If you wish to request large amounts of data please see:</p>\n<p><a href=\"ht"
+    },
+    "UK Met Office warnings": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T17:50:42.642Z",
+      "found": 0,
+      "note": "0 amber or red warnings in 3 days",
+      "configured": true
+    },
+    "Volcano activity": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T17:50:42.642Z",
+      "found": 0,
+      "note": "0 volcano reports in 10 days",
+      "configured": true,
+      "last_error": "403 https://volcano.si.edu/news/WeeklyVolcanoRSS.xml <!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <title>Smithso"
+    },
+    "UK NCSC": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T17:50:42.642Z",
+      "found": 0,
+      "note": "0 NCSC items in 3 days",
+      "configured": true
+    },
+    "Canadian Cyber Centre": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T17:50:42.642Z",
+      "found": 22,
+      "note": "22 Cyber Centre alerts in 3 days",
+      "configured": true
+    },
+    "NASA FIRMS fires": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T17:50:42.642Z",
+      "found": 0,
+      "note": "not configured (FIRMS_MAP_KEY not set)",
+      "configured": true
+    },
+    "Bluesky chatter": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T20:15:52.783Z",
+      "found": 4,
+      "note": "4 placed chatter posts",
+      "configured": true
+    },
+    "Watched events": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T20:15:52.783Z",
+      "found": 0,
+      "note": "0 event sightings",
+      "configured": true
+    },
+    "vendor:newsapi_ai.mjs": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T20:15:52.783Z",
+      "found": 0,
+      "note": "not configured (no key)",
+      "configured": false
+    },
+    "Civil unrest by country": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T20:15:52.783Z",
+      "found": 76,
+      "note": "76 leads across 30/30 countries",
+      "configured": true
+    },
+    "Major tech outage news": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T20:15:52.783Z",
+      "found": 58,
+      "note": "58 headline(s)",
+      "configured": true,
+      "last_error": "503 https://news.google.com/rss/search <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+    },
+    "Cloud provider status": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T20:15:52.783Z",
+      "found": 0,
+      "note": "0 wide incident(s) in 31 item(s)",
+      "configured": true
+    },
+    "Planned disruptions news": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T20:15:52.783Z",
+      "found": 140,
+      "note": "140 headline(s)",
+      "configured": true,
+      "last_error": "429 https://news.google.com/rss/search <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+    },
+    "National violence news": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2026-12-12T20:15:52.783Z",
+      "found": 71,
+      "note": "71 headline(s)",
+      "configured": true,
+      "last_error": "503 https://news.google.com/rss/search <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+    }
+  },
+  "national": [
+    {
+      "title": "FAA Grounds All U.S. Flights Amid \"Extraordinary\" Equipment Outage - Vocal",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR2xSMC00MTUweWtGQ0JvMXctQmFDa3NxYWJvOVNuMXcyUkdtTVhFV1VqWkFOSDk0b0thdXRXczRjVUFqQ3hqU0Vta2Mzb2FzUVJCODFNc3JVVmFndTFkbEkzS19zNDZGLTY3UTFUX0hQZWxGWDNXZ2xOQlNyNFE0cjVsTDlqZWZuRy1odHVn?oc=5",
+      "official": false
+    }
+  ],
+  "updated": "2026-12-12T20:15:52.783Z",
+  "failing": [],
+  "passes": {
+    "fast": "2026-12-12T20:05:42.273Z",
+    "wide": "2026-12-12T17:50:42.642Z",
+    "news": "2026-12-12T20:15:52.783Z"
+  }
+}
