@@ -1,0 +1,1500 @@
+{
+  "sources": {
+    "ReliefWeb": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T16:47:11.172Z",
+      "found": 1,
+      "configured": true,
+      "newest": "2026-12-21T02:55:33.000Z",
+      "gaps": [
+        {
+          "at": "2026-12-28T06:26:03.697Z",
+          "h": 279.9
+        }
+      ],
+      "advances": 1,
+      "quiet": false,
+      "tried": 1,
+      "failed": 0
+    },
+    "State Dept advisories": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T16:47:11.172Z",
+      "found": 7,
+      "configured": true,
+      "newest": "2027-01-01T00:00:00.000Z",
+      "gaps": [
+        {
+          "at": "2027-01-02T00:22:30.883Z",
+          "h": 96
+        }
+      ],
+      "advances": 1,
+      "quiet": false,
+      "tried": 1,
+      "failed": 0
+    },
+    "US embassy alerts": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T17:41:16.701Z",
+      "found": 23,
+      "note": "no feed for: ky",
+      "configured": true,
+      "newest": "2027-01-02T15:16:33.000Z",
+      "gaps": [
+        {
+          "at": "2026-12-27T23:01:02.682Z",
+          "h": 126.1
+        },
+        {
+          "at": "2027-01-02T01:35:52.598Z",
+          "h": 45.7
+        },
+        {
+          "at": "2026-12-31T02:35:03.900Z",
+          "h": 29
+        },
+        {
+          "at": "2026-12-29T21:34:18.283Z",
+          "h": 17.7
+        },
+        {
+          "at": "2026-12-28T14:34:17.899Z",
+          "h": 15.3
+        },
+        {
+          "at": "2027-01-02T14:06:31.173Z",
+          "h": 12.7
+        },
+        {
+          "at": "2026-12-29T04:06:12.083Z",
+          "h": 6.7
+        },
+        {
+          "at": "2026-12-28T16:51:12.596Z",
+          "h": 2.4
+        },
+        {
+          "at": "2026-12-28T19:06:01.966Z",
+          "h": 2.4
+        },
+        {
+          "at": "2027-01-02T16:00:49.064Z",
+          "h": 1.4
+        }
+      ],
+      "advances": 15,
+      "quiet": false,
+      "tried": 0,
+      "failed": 0
+    },
+    "UK FCDO travel advice": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T16:47:11.172Z",
+      "found": 2,
+      "configured": true,
+      "newest": "2027-01-02T01:19:05.000Z",
+      "gaps": [
+        {
+          "at": "2026-12-31T15:14:05.026Z",
+          "h": 51.4
+        },
+        {
+          "at": "2027-01-02T00:22:30.883Z",
+          "h": 32.7
+        },
+        {
+          "at": "2027-01-02T03:16:05.701Z",
+          "h": 2.1
+        }
+      ],
+      "advances": 3,
+      "quiet": false,
+      "tried": 27,
+      "failed": 0
+    },
+    "CDC travel notices": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T16:47:11.172Z",
+      "found": 0,
+      "configured": true,
+      "newest": "2026-12-16T05:00:00.000Z",
+      "gaps": [],
+      "advances": 0,
+      "quiet": false,
+      "tried": 1,
+      "failed": 0
+    },
+    "WHO outbreak news": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T16:47:11.172Z",
+      "found": 6,
+      "note": "6 WHO reports in 21 days: Middle East respiratory syndrome (MERS) - China | Nipah virus infection-India | Mpox clade Ia-Germany | Yellow fever - WHO African Region | Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo | WHO’s Global Public Health Intelligence Activities – 2025",
+      "configured": true,
+      "last_error": "The operation was aborted due to timeout",
+      "newest": "2026-12-20T16:27:18.000Z",
+      "gaps": [],
+      "advances": 0,
+      "quiet": false,
+      "tried": 1,
+      "failed": 0
+    },
+    "CDC cruise ship outbreaks": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T16:47:11.172Z",
+      "found": 0,
+      "note": "0 outbreak voyages ending in the last 30 days",
+      "configured": true,
+      "last_error": "The operation was aborted due to timeout",
+      "newest": null,
+      "gaps": [],
+      "advances": 0,
+      "quiet": false,
+      "tried": 1,
+      "failed": 0
+    },
+    "NWS alerts (U.S.)": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T17:41:16.701Z",
+      "found": 1,
+      "configured": true,
+      "newest": "2027-01-02T11:46:00.000Z",
+      "gaps": [
+        {
+          "at": "2026-12-31T09:48:26.058Z",
+          "h": 10.8
+        },
+        {
+          "at": "2027-01-01T08:53:31.123Z",
+          "h": 10.5
+        },
+        {
+          "at": "2027-01-02T06:25:28.448Z",
+          "h": 7.8
+        },
+        {
+          "at": "2026-12-28T02:06:02.437Z",
+          "h": 7
+        },
+        {
+          "at": "2026-12-27T01:06:17.008Z",
+          "h": 6.5
+        },
+        {
+          "at": "2026-12-31T18:03:29.880Z",
+          "h": 6.1
+        },
+        {
+          "at": "2026-12-30T17:18:33.601Z",
+          "h": 5.7
+        },
+        {
+          "at": "2027-01-02T11:48:26.965Z",
+          "h": 5.4
+        },
+        {
+          "at": "2026-12-27T18:01:07.602Z",
+          "h": 5
+        },
+        {
+          "at": "2026-12-29T17:00:55.013Z",
+          "h": 4.7
+        }
+      ],
+      "advances": 91,
+      "quiet": false,
+      "tried": 27,
+      "failed": 0,
+      "last_error": "all 27 requests failed"
+    },
+    "NHC hurricanes": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T17:41:16.701Z",
+      "found": 0,
+      "configured": true,
+      "newest": null,
+      "gaps": [],
+      "advances": 0,
+      "quiet": false,
+      "tried": 2,
+      "failed": 0
+    },
+    "USGS earthquakes": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T17:41:16.701Z",
+      "found": 0,
+      "configured": true,
+      "newest": "2026-12-19T21:36:22.332Z",
+      "gaps": [],
+      "advances": 0,
+      "quiet": false,
+      "tried": 1,
+      "failed": 0
+    },
+    "GDACS": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T17:41:16.701Z",
+      "found": 0,
+      "configured": true,
+      "last_error": "fetch failed",
+      "newest": "2026-12-26T09:18:16.000Z",
+      "gaps": [],
+      "advances": 0,
+      "quiet": false,
+      "tried": 1,
+      "failed": 0
+    },
+    "FAA airport status": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T17:41:16.701Z",
+      "found": 10,
+      "note": "10 airport program(s) read",
+      "configured": true,
+      "newest": "2027-01-02T17:41:16.701Z",
+      "gaps": [
+        {
+          "at": "2026-12-28T11:48:09.141Z",
+          "h": 7.9
+        },
+        {
+          "at": "2026-12-31T13:34:37.808Z",
+          "h": 6.8
+        },
+        {
+          "at": "2027-01-01T11:03:29.837Z",
+          "h": 6.3
+        },
+        {
+          "at": "2026-12-27T12:18:27.374Z",
+          "h": 6.2
+        },
+        {
+          "at": "2026-12-29T13:06:21.749Z",
+          "h": 6
+        },
+        {
+          "at": "2026-12-30T13:34:39.571Z",
+          "h": 6
+        },
+        {
+          "at": "2027-01-02T11:33:56.154Z",
+          "h": 4.8
+        },
+        {
+          "at": "2027-01-01T13:34:36.763Z",
+          "h": 1.7
+        },
+        {
+          "at": "2026-12-31T15:48:11.083Z",
+          "h": 1.4
+        },
+        {
+          "at": "2026-12-31T17:48:18.871Z",
+          "h": 1
+        }
+      ],
+      "advances": 1012,
+      "quiet": false,
+      "tried": 1,
+      "failed": 0
+    },
+    "National aviation news": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T17:41:16.701Z",
+      "found": 1,
+      "configured": true,
+      "last_error": "503 https://news.google.com/rss/search <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b",
+      "newest": "2027-01-02T10:35:44.000Z",
+      "gaps": [
+        {
+          "at": "2026-12-31T12:38:35.674Z",
+          "h": 42.8
+        },
+        {
+          "at": "2026-12-29T12:01:01.537Z",
+          "h": 39.8
+        },
+        {
+          "at": "2026-12-27T02:41:16.739Z",
+          "h": 25.1
+        },
+        {
+          "at": "2027-01-02T11:00:54.048Z",
+          "h": 23.7
+        },
+        {
+          "at": "2026-12-28T03:36:05.175Z",
+          "h": 20.2
+        },
+        {
+          "at": "2027-01-01T01:18:44.278Z",
+          "h": 11.9
+        },
+        {
+          "at": "2027-01-01T19:05:44.905Z",
+          "h": 8.7
+        },
+        {
+          "at": "2026-12-30T12:19:45.170Z",
+          "h": 4.3
+        },
+        {
+          "at": "2026-12-28T17:18:24.968Z",
+          "h": 3.3
+        },
+        {
+          "at": "2027-01-01T23:18:33.258Z",
+          "h": 1.7
+        }
+      ],
+      "advances": 13,
+      "quiet": false,
+      "tried": 1,
+      "failed": 0
+    },
+    "News leads": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T17:41:16.701Z",
+      "found": 12,
+      "configured": true,
+      "newest": "2027-01-02T06:02:53.000Z",
+      "gaps": [
+        {
+          "at": "2026-12-28T02:41:37.038Z",
+          "h": 20.2
+        },
+        {
+          "at": "2026-12-30T13:41:20.204Z",
+          "h": 17
+        },
+        {
+          "at": "2026-12-27T03:17:47.423Z",
+          "h": 14.9
+        },
+        {
+          "at": "2027-01-01T11:40:55.204Z",
+          "h": 11.2
+        },
+        {
+          "at": "2026-12-31T00:23:32.009Z",
+          "h": 8.1
+        },
+        {
+          "at": "2026-12-29T11:41:34.575Z",
+          "h": 6.4
+        },
+        {
+          "at": "2026-12-29T00:21:03.389Z",
+          "h": 6.2
+        },
+        {
+          "at": "2027-01-01T22:41:00.588Z",
+          "h": 6.1
+        },
+        {
+          "at": "2026-12-28T04:42:27.134Z",
+          "h": 5.5
+        },
+        {
+          "at": "2026-12-31T07:41:02.489Z",
+          "h": 5.5
+        }
+      ],
+      "advances": 35,
+      "quiet": false,
+      "tried": 65,
+      "failed": 1
+    },
+    "Cruise port leads": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T17:41:16.701Z",
+      "found": 3,
+      "configured": true,
+      "newest": "2027-01-02T00:32:59.000Z",
+      "gaps": [
+        {
+          "at": "2027-01-02T00:48:14.841Z",
+          "h": 51.3
+        },
+        {
+          "at": "2026-12-30T12:19:45.170Z",
+          "h": 21.9
+        },
+        {
+          "at": "2026-12-31T18:16:33.281Z",
+          "h": 9.1
+        },
+        {
+          "at": "2026-12-29T14:41:24.756Z",
+          "h": 7.2
+        }
+      ],
+      "advances": 4,
+      "quiet": false,
+      "tried": 45,
+      "failed": 0
+    },
+    "Data breaches (HIBP)": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T16:47:11.172Z",
+      "found": 2,
+      "configured": true,
+      "newest": "2026-12-30T14:30:42.000Z",
+      "gaps": [
+        {
+          "at": "2026-12-30T15:15:01.099Z",
+          "h": 163.9
+        }
+      ],
+      "advances": 1,
+      "quiet": false,
+      "tried": 1,
+      "failed": 0
+    },
+    "FTC consumer alerts": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T16:47:11.172Z",
+      "found": 0,
+      "configured": true,
+      "newest": null,
+      "gaps": [],
+      "advances": 0,
+      "quiet": false,
+      "tried": 2,
+      "failed": 1
+    },
+    "FBI IC3 PSAs": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T16:47:11.172Z",
+      "found": 0,
+      "configured": true,
+      "newest": "2026-12-17T22:00:00.000Z",
+      "gaps": [],
+      "advances": 0,
+      "quiet": false,
+      "tried": 1,
+      "failed": 0
+    },
+    "URLhaus": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T16:47:11.172Z",
+      "found": 2,
+      "configured": true,
+      "newest": "2027-01-02T15:17:16.000Z",
+      "gaps": [
+        {
+          "at": "2027-01-01T12:53:30.300Z",
+          "h": 19
+        },
+        {
+          "at": "2027-01-02T06:20:24.401Z",
+          "h": 11.7
+        },
+        {
+          "at": "2026-12-31T00:23:32.009Z",
+          "h": 6.3
+        },
+        {
+          "at": "2027-01-02T15:12:34.148Z",
+          "h": 6.2
+        },
+        {
+          "at": "2026-12-30T09:16:09.614Z",
+          "h": 4.9
+        },
+        {
+          "at": "2026-12-31T15:14:05.026Z",
+          "h": 4.4
+        },
+        {
+          "at": "2026-12-29T06:23:21.437Z",
+          "h": 4.2
+        },
+        {
+          "at": "2026-12-27T09:14:16.824Z",
+          "h": 3.9
+        },
+        {
+          "at": "2026-12-28T09:19:50.058Z",
+          "h": 3.8
+        },
+        {
+          "at": "2027-01-01T18:16:25.622Z",
+          "h": 3.8
+        }
+      ],
+      "advances": 44,
+      "quiet": false,
+      "tried": 1,
+      "failed": 0,
+      "last_error": "The operation was aborted due to timeout"
+    },
+    "OpenPhish": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T16:47:11.172Z",
+      "found": 6,
+      "configured": true,
+      "newest": "2027-01-02T16:47:11.172Z",
+      "gaps": [
+        {
+          "at": "2026-12-27T06:51:11.343Z",
+          "h": 3.6
+        },
+        {
+          "at": "2027-01-01T12:53:30.300Z",
+          "h": 3.6
+        },
+        {
+          "at": "2026-12-27T00:26:11.207Z",
+          "h": 3.2
+        },
+        {
+          "at": "2026-12-28T00:26:12.779Z",
+          "h": 3.2
+        },
+        {
+          "at": "2026-12-31T00:23:32.009Z",
+          "h": 3.2
+        },
+        {
+          "at": "2027-01-02T00:22:30.883Z",
+          "h": 3.2
+        },
+        {
+          "at": "2026-12-27T12:18:27.374Z",
+          "h": 3.1
+        },
+        {
+          "at": "2026-12-27T18:21:04.957Z",
+          "h": 3.1
+        },
+        {
+          "at": "2026-12-28T06:26:03.697Z",
+          "h": 3.1
+        },
+        {
+          "at": "2026-12-29T00:21:03.389Z",
+          "h": 3.1
+        }
+      ],
+      "advances": 76,
+      "quiet": false,
+      "tried": 1,
+      "failed": 0,
+      "last_error": "503 https://openphish.com/feed.txt \n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  "
+    },
+    "DHS NTAS": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T17:41:16.701Z",
+      "found": 0,
+      "note": "0 NTAS items in 30 days (feed)",
+      "configured": true,
+      "newest": "2027-01-02T03:20:26.607Z",
+      "gaps": [],
+      "advances": 0,
+      "quiet": false,
+      "tried": 1,
+      "failed": 0,
+      "last_error": "403 https://www.dhs.gov/national-terrorism-advisory-system <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;dhs&#46;gov&#47"
+    },
+    "NWS severe alerts (all U.S.)": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T17:41:16.701Z",
+      "found": 106,
+      "note": "106 severe/extreme alerts nationwide",
+      "configured": true,
+      "last_error": "503 https://api.weather.gov/alerts/active <HTML><HEAD><TITLE>Error</TITLE></HEAD><BODY>\nAn error occurred while processing your request.<p>\nReference&#32;&#35;102&#46;8c4ddb17&#46;1798488518&#46;bece288",
+      "newest": "2027-01-02T17:42:00.000Z",
+      "gaps": [
+        {
+          "at": "2026-12-31T00:03:30.903Z",
+          "h": 1.1
+        },
+        {
+          "at": "2027-01-02T13:41:15.966Z",
+          "h": 1.1
+        },
+        {
+          "at": "2026-12-27T10:34:12.414Z",
+          "h": 1
+        },
+        {
+          "at": "2026-12-31T08:38:29.696Z",
+          "h": 0.9
+        },
+        {
+          "at": "2027-01-02T16:00:49.064Z",
+          "h": 0.9
+        },
+        {
+          "at": "2026-12-27T05:06:01.862Z",
+          "h": 0.8
+        },
+        {
+          "at": "2026-12-27T06:41:09.859Z",
+          "h": 0.8
+        },
+        {
+          "at": "2026-12-27T08:34:04.109Z",
+          "h": 0.8
+        },
+        {
+          "at": "2026-12-28T10:18:44.286Z",
+          "h": 0.8
+        },
+        {
+          "at": "2026-12-30T11:34:24.437Z",
+          "h": 0.8
+        }
+      ],
+      "advances": 845,
+      "quiet": false,
+      "tried": 1,
+      "failed": 0
+    },
+    "U.S. wildfires (NIFC)": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T17:41:16.701Z",
+      "found": 15,
+      "note": "15 active wildfires of 500+ acres",
+      "configured": true,
+      "last_error": "fetch failed",
+      "newest": "2026-12-31T21:54:43.547Z",
+      "gaps": [
+        {
+          "at": "2026-12-29T16:00:59.357Z",
+          "h": 60
+        },
+        {
+          "at": "2026-12-27T04:01:04.409Z",
+          "h": 51
+        },
+        {
+          "at": "2026-12-31T20:34:15.455Z",
+          "h": 20.9
+        },
+        {
+          "at": "2026-12-30T16:41:12.739Z",
+          "h": 15.7
+        },
+        {
+          "at": "2026-12-29T23:18:34.952Z",
+          "h": 4.7
+        },
+        {
+          "at": "2026-12-30T21:33:46.189Z",
+          "h": 3.4
+        },
+        {
+          "at": "2026-12-29T18:35:40.705Z",
+          "h": 2.8
+        },
+        {
+          "at": "2026-12-30T01:08:09.342Z",
+          "h": 1.6
+        },
+        {
+          "at": "2026-12-30T23:03:31.535Z",
+          "h": 1.5
+        },
+        {
+          "at": "2026-12-31T22:03:27.599Z",
+          "h": 1.5
+        }
+      ],
+      "advances": 22,
+      "quiet": false,
+      "tried": 1,
+      "failed": 0
+    },
+    "Violence leads": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T17:41:16.701Z",
+      "found": 66,
+      "configured": true,
+      "newest": "2027-01-02T16:56:55.000Z",
+      "gaps": [
+        {
+          "at": "2027-01-01T05:41:24.083Z",
+          "h": 2.9
+        },
+        {
+          "at": "2026-12-27T10:40:49.562Z",
+          "h": 2.8
+        },
+        {
+          "at": "2026-12-31T20:41:15.496Z",
+          "h": 2.2
+        },
+        {
+          "at": "2026-12-30T05:41:31.755Z",
+          "h": 2
+        },
+        {
+          "at": "2027-01-02T08:41:22.406Z",
+          "h": 2
+        },
+        {
+          "at": "2026-12-26T19:41:28.611Z",
+          "h": 1.8
+        },
+        {
+          "at": "2026-12-27T06:43:00.452Z",
+          "h": 1.8
+        },
+        {
+          "at": "2026-12-27T17:41:21.667Z",
+          "h": 1.8
+        },
+        {
+          "at": "2026-12-27T19:41:30.161Z",
+          "h": 1.8
+        },
+        {
+          "at": "2027-01-02T11:40:57.256Z",
+          "h": 1.8
+        }
+      ],
+      "advances": 201,
+      "quiet": false,
+      "tried": 65,
+      "failed": 0
+    },
+    "GDELT unrest and terrorism": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_error": "fetch failed",
+      "last_ok": "2027-01-02T17:41:16.701Z",
+      "found": 37,
+      "note": "37 GDELT articles",
+      "configured": true,
+      "newest": "2027-01-02T17:45:00.000Z",
+      "gaps": [
+        {
+          "at": "2026-12-27T00:26:11.207Z",
+          "h": 1.8
+        },
+        {
+          "at": "2026-12-26T21:40:57.996Z",
+          "h": 1.5
+        },
+        {
+          "at": "2026-12-27T04:41:44.035Z",
+          "h": 1.5
+        },
+        {
+          "at": "2026-12-27T08:41:13.980Z",
+          "h": 1.5
+        },
+        {
+          "at": "2026-12-27T10:40:49.562Z",
+          "h": 1.5
+        },
+        {
+          "at": "2026-12-27T13:41:13.953Z",
+          "h": 1.5
+        },
+        {
+          "at": "2026-12-27T20:41:10.786Z",
+          "h": 1.5
+        },
+        {
+          "at": "2027-01-02T14:40:46.815Z",
+          "h": 1.5
+        },
+        {
+          "at": "2026-12-28T16:21:04.625Z",
+          "h": 1.3
+        },
+        {
+          "at": "2026-12-30T10:25:51.201Z",
+          "h": 1.3
+        }
+      ],
+      "advances": 242,
+      "quiet": false,
+      "tried": 9,
+      "failed": 0
+    },
+    "Faith venue incidents": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T17:41:16.701Z",
+      "found": 10,
+      "note": "10 faith-venue leads",
+      "configured": true,
+      "last_error": "429 https://news.google.com/rss/search <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b",
+      "newest": "2027-01-02T12:52:08.000Z",
+      "gaps": [
+        {
+          "at": "2026-12-27T13:41:13.953Z",
+          "h": 22.6
+        },
+        {
+          "at": "2027-01-02T13:41:15.966Z",
+          "h": 13.6
+        },
+        {
+          "at": "2026-12-27T20:41:10.786Z",
+          "h": 7.6
+        },
+        {
+          "at": "2026-12-31T11:41:23.181Z",
+          "h": 7.2
+        },
+        {
+          "at": "2027-01-01T05:41:24.083Z",
+          "h": 6.6
+        },
+        {
+          "at": "2026-12-31T16:41:11.635Z",
+          "h": 6.2
+        },
+        {
+          "at": "2027-01-01T15:15:01.138Z",
+          "h": 5.8
+        },
+        {
+          "at": "2027-01-01T20:40:56.356Z",
+          "h": 4.8
+        },
+        {
+          "at": "2026-12-30T22:41:25.913Z",
+          "h": 4.4
+        },
+        {
+          "at": "2027-01-01T23:41:51.687Z",
+          "h": 4.3
+        }
+      ],
+      "advances": 84,
+      "quiet": false,
+      "tried": 1,
+      "failed": 0
+    },
+    "CISA cyber alerts": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T17:41:16.701Z",
+      "found": 2,
+      "note": "2 CISA items in 3 days",
+      "configured": true,
+      "newest": "2026-12-31T12:00:00.000Z",
+      "gaps": [
+        {
+          "at": "2026-12-28T20:41:27.903Z",
+          "h": 12
+        },
+        {
+          "at": "2026-12-29T18:41:13.927Z",
+          "h": 12
+        },
+        {
+          "at": "2026-12-29T19:40:59.810Z",
+          "h": 12
+        },
+        {
+          "at": "2026-12-30T16:41:12.739Z",
+          "h": 12
+        },
+        {
+          "at": "2026-12-30T19:41:24.916Z",
+          "h": 12
+        },
+        {
+          "at": "2026-12-31T17:41:26.833Z",
+          "h": 12
+        },
+        {
+          "at": "2026-12-31T18:41:01.139Z",
+          "h": 12
+        }
+      ],
+      "advances": 7,
+      "quiet": false,
+      "tried": 2,
+      "failed": 0
+    },
+    "Canada travel advisories": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T16:47:11.172Z",
+      "found": 16,
+      "note": "16 advisories updated in 3 days",
+      "configured": true,
+      "last_error": "fetch failed",
+      "newest": "2027-01-02T14:04:00.000Z",
+      "gaps": [
+        {
+          "at": "2026-12-28T12:20:48.808Z",
+          "h": 90.3
+        },
+        {
+          "at": "2026-12-31T21:13:06.258Z",
+          "h": 45.7
+        },
+        {
+          "at": "2027-01-02T00:31:35.050Z",
+          "h": 29.4
+        },
+        {
+          "at": "2026-12-29T18:17:44.321Z",
+          "h": 19.7
+        },
+        {
+          "at": "2026-12-28T21:13:11.098Z",
+          "h": 9.8
+        },
+        {
+          "at": "2027-01-02T15:12:34.148Z",
+          "h": 6.2
+        },
+        {
+          "at": "2026-12-30T00:20:52.572Z",
+          "h": 5.5
+        },
+        {
+          "at": "2027-01-02T06:20:24.401Z",
+          "h": 3.5
+        },
+        {
+          "at": "2027-01-02T03:16:05.701Z",
+          "h": 2.3
+        },
+        {
+          "at": "2027-01-02T09:14:12.526Z",
+          "h": 1.6
+        }
+      ],
+      "advances": 10,
+      "quiet": false,
+      "tried": 17,
+      "failed": 0
+    },
+    "NOAA tsunami": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T17:41:16.701Z",
+      "found": 0,
+      "note": "0 tsunami warnings, watches or advisories in 48 hours",
+      "configured": true,
+      "newest": null,
+      "gaps": [],
+      "advances": 0,
+      "quiet": false,
+      "tried": 2,
+      "failed": 0
+    },
+    "NOAA space weather": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T16:47:11.172Z",
+      "found": 0,
+      "note": "0 severe space weather alerts in 2 days",
+      "configured": true,
+      "newest": null,
+      "gaps": [],
+      "advances": 0,
+      "quiet": false,
+      "tried": 1,
+      "failed": 0
+    },
+    "ECDC threats report": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T16:47:11.172Z",
+      "found": 0,
+      "note": "0 weekly reports in 10 days",
+      "configured": true,
+      "newest": null,
+      "gaps": [],
+      "advances": 0,
+      "quiet": false,
+      "tried": 1,
+      "failed": 0
+    },
+    "UK flood warnings": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T16:47:11.172Z",
+      "found": 0,
+      "note": "0 flood warnings in 2 days",
+      "configured": true,
+      "last_error": "503 https://environment.data.gov.uk/flood-monitoring/id/floods <html>\r\n<head><title>503 Service Temporarily Unavailable</title></head>\r\n<body>\r\n<center><h1>503 Service Temporarily Unavailable</h1></center>\r\n<hr><center>n",
+      "newest": "2026-12-29T18:07:00.000Z",
+      "gaps": [
+        {
+          "at": "2026-12-29T21:14:02.044Z",
+          "h": 57.8
+        },
+        {
+          "at": "2026-12-27T09:14:16.824Z",
+          "h": 22.1
+        }
+      ],
+      "advances": 2,
+      "quiet": false,
+      "tried": 1,
+      "failed": 0
+    },
+    "UK Met Office warnings": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T16:47:11.172Z",
+      "found": 0,
+      "note": "0 amber or red warnings in 3 days",
+      "configured": true,
+      "newest": null,
+      "gaps": [],
+      "advances": 0,
+      "quiet": false,
+      "tried": 1,
+      "failed": 0
+    },
+    "Volcano activity": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T16:47:11.172Z",
+      "found": 15,
+      "note": "15 volcano reports in 10 days",
+      "configured": true,
+      "last_error": "403 https://volcano.si.edu/news/WeeklyVolcanoRSS.xml <!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <title>Smithso",
+      "newest": "2026-12-30T07:18:15.000Z",
+      "gaps": [
+        {
+          "at": "2026-12-30T21:13:21.291Z",
+          "h": 193.4
+        }
+      ],
+      "advances": 1,
+      "quiet": false,
+      "tried": 1,
+      "failed": 0
+    },
+    "UK NCSC": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T16:47:11.172Z",
+      "found": 0,
+      "note": "0 NCSC items in 3 days",
+      "configured": true,
+      "newest": "2026-12-30T12:00:00.000Z",
+      "gaps": [],
+      "advances": 0,
+      "quiet": false,
+      "tried": 1,
+      "failed": 0
+    },
+    "Canadian Cyber Centre": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T16:47:11.172Z",
+      "found": 4,
+      "note": "4 Cyber Centre alerts in 3 days",
+      "configured": true,
+      "newest": "2026-12-31T18:08:10.000Z",
+      "gaps": [
+        {
+          "at": "2026-12-29T15:15:13.770Z",
+          "h": 119.4
+        },
+        {
+          "at": "2026-12-31T18:16:33.281Z",
+          "h": 25.2
+        },
+        {
+          "at": "2026-12-30T15:15:01.099Z",
+          "h": 17.9
+        },
+        {
+          "at": "2026-12-30T18:16:46.429Z",
+          "h": 4.2
+        },
+        {
+          "at": "2026-12-29T21:14:02.044Z",
+          "h": 2.6
+        },
+        {
+          "at": "2026-12-29T18:17:44.321Z",
+          "h": 1.1
+        }
+      ],
+      "advances": 6,
+      "quiet": false,
+      "tried": 1,
+      "failed": 0
+    },
+    "NASA FIRMS fires": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T16:47:11.172Z",
+      "found": 0,
+      "note": "not configured (FIRMS_MAP_KEY not set)",
+      "configured": true,
+      "newest": null,
+      "gaps": [],
+      "advances": 0,
+      "quiet": false,
+      "tried": 0,
+      "failed": 0
+    },
+    "Bluesky chatter": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T17:41:16.701Z",
+      "found": 1,
+      "note": "1 placed chatter posts",
+      "configured": true,
+      "newest": "2027-01-02T17:19:12.713Z",
+      "gaps": [
+        {
+          "at": "2027-01-02T10:41:00.513Z",
+          "h": 13.3
+        },
+        {
+          "at": "2026-12-28T12:20:48.808Z",
+          "h": 10.4
+        },
+        {
+          "at": "2026-12-27T19:41:30.161Z",
+          "h": 9.2
+        },
+        {
+          "at": "2026-12-30T12:42:17.221Z",
+          "h": 8.3
+        },
+        {
+          "at": "2027-01-01T18:41:03.881Z",
+          "h": 8.1
+        },
+        {
+          "at": "2026-12-31T18:41:01.139Z",
+          "h": 6
+        },
+        {
+          "at": "2027-01-02T17:41:16.701Z",
+          "h": 5.9
+        },
+        {
+          "at": "2026-12-28T00:26:12.779Z",
+          "h": 5.4
+        },
+        {
+          "at": "2026-12-31T06:46:42.664Z",
+          "h": 5.2
+        },
+        {
+          "at": "2026-12-31T12:19:29.043Z",
+          "h": 5.2
+        }
+      ],
+      "advances": 61,
+      "quiet": false,
+      "tried": 8,
+      "failed": 0,
+      "last_error": "502 https://bsky.social/xrpc/app.bsky.feed.searchPosts {\"error\":\"UpstreamFailure\",\"message\":\"Upstream service unreachable\"}"
+    },
+    "Watched events": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T17:41:16.701Z",
+      "found": 0,
+      "note": "0 event sightings",
+      "configured": true,
+      "newest": null,
+      "gaps": [],
+      "advances": 0,
+      "quiet": false,
+      "tried": 0,
+      "failed": 0
+    },
+    "vendor:newsapi_ai.mjs": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T17:41:16.701Z",
+      "found": 0,
+      "note": "not configured (no key)",
+      "configured": false,
+      "newest": null,
+      "gaps": [],
+      "advances": 0,
+      "quiet": false
+    },
+    "Civil unrest by country": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T17:41:16.701Z",
+      "found": 22,
+      "note": "22 leads across 30/30 countries",
+      "configured": true,
+      "newest": "2027-01-02T14:12:24.000Z",
+      "gaps": [
+        {
+          "at": "2027-01-01T11:40:55.204Z",
+          "h": 8
+        },
+        {
+          "at": "2026-12-27T23:41:19.395Z",
+          "h": 6.6
+        },
+        {
+          "at": "2026-12-30T22:41:25.913Z",
+          "h": 6.6
+        },
+        {
+          "at": "2027-01-01T17:41:06.051Z",
+          "h": 6
+        },
+        {
+          "at": "2027-01-02T10:41:00.513Z",
+          "h": 5
+        },
+        {
+          "at": "2026-12-30T06:23:07.268Z",
+          "h": 4.9
+        },
+        {
+          "at": "2026-12-27T06:43:00.452Z",
+          "h": 3.7
+        },
+        {
+          "at": "2026-12-30T13:41:20.204Z",
+          "h": 3.6
+        },
+        {
+          "at": "2026-12-27T20:41:10.786Z",
+          "h": 3.2
+        },
+        {
+          "at": "2026-12-27T09:14:16.824Z",
+          "h": 3
+        }
+      ],
+      "advances": 94,
+      "quiet": false,
+      "tried": 30,
+      "failed": 0
+    },
+    "Major tech outage news": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T17:41:16.701Z",
+      "found": 191,
+      "note": "191 headline(s)",
+      "configured": true,
+      "last_error": "429 https://news.google.com/rss/search <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b",
+      "newest": "2027-01-02T17:31:45.000Z",
+      "gaps": [
+        {
+          "at": "2026-12-31T03:34:51.028Z",
+          "h": 2.5
+        },
+        {
+          "at": "2027-01-01T23:06:21.832Z",
+          "h": 1.6
+        },
+        {
+          "at": "2027-01-01T09:33:26.079Z",
+          "h": 1.4
+        },
+        {
+          "at": "2027-01-01T11:38:27.059Z",
+          "h": 1.3
+        },
+        {
+          "at": "2026-12-29T02:17:00.749Z",
+          "h": 1.2
+        },
+        {
+          "at": "2026-12-31T23:34:31.195Z",
+          "h": 1.2
+        },
+        {
+          "at": "2027-01-02T00:22:30.883Z",
+          "h": 1.2
+        },
+        {
+          "at": "2027-01-02T17:30:50.017Z",
+          "h": 1.2
+        },
+        {
+          "at": "2026-12-27T22:41:35.737Z",
+          "h": 1.1
+        },
+        {
+          "at": "2026-12-31T06:23:19.018Z",
+          "h": 1.1
+        }
+      ],
+      "advances": 475,
+      "quiet": false,
+      "tried": 10,
+      "failed": 0
+    },
+    "Cloud provider status": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T17:41:16.701Z",
+      "found": 0,
+      "note": "0 wide incident(s) in 81 item(s)",
+      "configured": true,
+      "newest": null,
+      "gaps": [],
+      "advances": 0,
+      "quiet": false,
+      "tried": 6,
+      "failed": 0
+    },
+    "Planned disruptions news": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T17:41:16.701Z",
+      "found": 126,
+      "note": "126 headline(s)",
+      "configured": true,
+      "last_error": "429 https://news.google.com/rss/search <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b",
+      "newest": "2027-01-02T17:08:00.000Z",
+      "gaps": [
+        {
+          "at": "2026-12-31T02:41:12.650Z",
+          "h": 3.3
+        },
+        {
+          "at": "2027-01-02T02:47:39.226Z",
+          "h": 3.3
+        },
+        {
+          "at": "2026-12-31T15:14:05.026Z",
+          "h": 2.4
+        },
+        {
+          "at": "2026-12-27T03:41:19.046Z",
+          "h": 2.3
+        },
+        {
+          "at": "2026-12-29T01:48:49.420Z",
+          "h": 2.2
+        },
+        {
+          "at": "2026-12-30T02:41:27.890Z",
+          "h": 2.2
+        },
+        {
+          "at": "2027-01-02T04:40:58.157Z",
+          "h": 2.2
+        },
+        {
+          "at": "2026-12-29T06:23:21.437Z",
+          "h": 2.1
+        },
+        {
+          "at": "2027-01-01T22:41:00.588Z",
+          "h": 2.1
+        },
+        {
+          "at": "2026-12-27T00:26:11.207Z",
+          "h": 2
+        }
+      ],
+      "advances": 169,
+      "quiet": false,
+      "tried": 7,
+      "failed": 0
+    },
+    "National violence news": {
+      "consecutive_failures": 0,
+      "ok": true,
+      "last_ok": "2027-01-02T17:41:16.701Z",
+      "found": 56,
+      "note": "56 headline(s)",
+      "configured": true,
+      "last_error": "503 https://news.google.com/rss/search <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b",
+      "newest": "2027-01-02T17:24:08.000Z",
+      "gaps": [
+        {
+          "at": "2026-12-29T09:16:51.356Z",
+          "h": 3.8
+        },
+        {
+          "at": "2026-12-30T11:48:03.161Z",
+          "h": 3.5
+        },
+        {
+          "at": "2027-01-01T07:08:13.878Z",
+          "h": 2.4
+        },
+        {
+          "at": "2026-12-29T04:46:00.694Z",
+          "h": 2.2
+        },
+        {
+          "at": "2027-01-01T01:33:26.103Z",
+          "h": 2.2
+        },
+        {
+          "at": "2026-12-26T19:34:29.251Z",
+          "h": 2.1
+        },
+        {
+          "at": "2026-12-28T09:06:21.415Z",
+          "h": 2.1
+        },
+        {
+          "at": "2026-12-30T09:00:53.256Z",
+          "h": 2.1
+        },
+        {
+          "at": "2026-12-31T22:03:27.599Z",
+          "h": 2.1
+        },
+        {
+          "at": "2026-12-30T05:05:53.787Z",
+          "h": 1.9
+        }
+      ],
+      "advances": 303,
+      "quiet": false,
+      "tried": 3,
+      "failed": 0
+    }
+  },
+  "national": [
+    {
+      "title": "FAA issues national ground stop due to 'extraordinary circumstance and reasons for safety\\ - The Daily News | Texas' Oldest Newspaper",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQQUNnZDlyNWFwdU1yU3VsODF5SHRaWklYdDJHWEtlVnBxdUVCTEtXdlhHa05TazVVUVJkdU9QbTVXdjlFQncwREY3OFNtZGtUZUJGSzFHdmQtSjZrcXhvTW9GRUx5NDhZUVNPaUVyU0M3ZlBMNXh2cHg0djlra3lBVy1nWVFna3ZZSEJWeWFRaWt1czZQRGswV2lGVF9JU1VaQ2Z3X1RudTNEQnRfYlU5TVhWM1FVUGs5YVJPSGExaWN1STl1YldrTU5POFNpaUxoSnlJNkdXRDNsdkxsWlQzMHRfVU81R1FlXzMyLWg1OGs4T0pHT0lTMkw0MWI0bU01ZUk2LXBCdm5vcTM0NVE?oc=5",
+      "official": false
+    }
+  ],
+  "updated": "2027-01-02T17:41:16.701Z",
+  "failing": [],
+  "passes": {
+    "fast": "2027-01-02T17:36:02.512Z",
+    "wide": "2027-01-02T16:47:11.172Z",
+    "news": "2027-01-02T17:41:16.701Z"
+  },
+  "quiet": []
+}
